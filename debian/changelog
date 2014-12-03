@@ -1,0 +1,25 @@
+gnucheese (1.00-4) unstable; urgency=low
+
+  * Correct URL in watch file.
+
+ -- Michel Van den Bergh <michel.vandenbergh@uhasselt.be>  Wed, 03 Dec 2014 19:20:00 +0100
+
+gnucheese (1.00-3) unstable; urgency=low
+
+  * Add watch file
+
+  * Silence more lintian warnings
+
+ -- Michel Van den Bergh <michel.vandenbergh@uhasselt.be>  Wed, 03 Dec 2014 19:10:00 +0100
+
+gnucheese (1.00-2) unstable; urgency=low
+
+  * Silence lintian warnings
+
+ -- Michel Van den Bergh <michel.vandenbergh@uhasselt.be>  Wed, 03 Dec 2014 19:00:00 +0100
+
+gnucheese (1.00-1) unstable; urgency=low
+
+  * Initial release (Closes: #771853)  
+
+ -- Michel Van den Bergh <michel.vandenbergh@uhasselt.be>  Mon, 01 Dec 2014 18:08:56 +0100
