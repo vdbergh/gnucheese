@@ -1,0 +1,71 @@
+=head1 NAME
+
+gnucheese - a modern chess engine based on GNU Chess 5.07.
+
+=head1 SYNOPSIS
+
+gnucheese [options]
+
+=head1 DESCRIPTION
+
+GnuCheese is an independent fork of the venerable GNU Chess 5.07 chess
+engine.
+
+GnuCheese is unrelated to GNU Chess 6 which has been released by the
+Free Software Foundation and which is a rebranded Fruit engine.
+
+Currently GnuCheese is about 180 elo stronger than GNU Chess 6 at the
+time control of 40 moves per 60 seconds.
+
+This project was originally started as an attempt ot fix a number of
+well-known bugs in GNU Chess 5.07 which dragged down its intrinsic
+strength. A number of updated versions were released, the most recent
+one being GNU Chess 5.60.  To reduce the possibility of confusion with
+GNU Chess 6, the engine has been renamed as GnuCheese 1.00.  
+
+GnuCheese supports both the UCI and the CECP (xboard) protocol for
+seamless integration with every possible Chess GUI.
+
+GnuCheese supports Gaviota endgame table bases, allowing for more
+accurate endgame play.
+
+=head1 OPTIONS
+
+=over 4
+
+=item B<-h>, B<--help> 
+
+Display help and exit.
+
+=item B<-v>, B<--version>
+
+Display version and exit.
+
+=item B<--sig>
+
+Display signature and exit.
+
+=item B<--bench>
+
+Perform benchmark and exit.
+
+=item B<-c file>, B<--config=file>
+
+Load settings from file.
+
+=back
+
+=head1 AUTHORS
+
+ Michel Van den Bergh <michel.vandenbergh@uhasselt.be>
+ Chua Kong Sian 
+ Stuart Cracraft <cracraft@ai.mit.edu>
+	<cracraft@stanfordalumni.org>
+	<cracraft@earthlink.net>
+ Lukas Geyer <lukas@debian.org>
+ Simon Waters <simon@wretched.demon.co.uk>
+ David A. Wheeler <dwheeler@dwheeler.com>
+
+=head1 SEE ALSO
+
+xboard(6)
