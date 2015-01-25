@@ -11,7 +11,7 @@ Homepage: http://hardy.uhasselt.be/GnuCheese
 Package: gnucheese
 Architecture: any
 Depends: ${shlibs:Depends}, ${misc:Depends}
-Description: Modern chess engine based on GNU Chess 5.07.
+Description: modern chess engine based on GNU Chess 5.07
  GnuCheese is an independent fork of the venerable GNU Chess 5.07
  chess engine. GnuCheese is unrelated to GNU Chess 6 which has been
  released by the Free Software Foundation and which is a rebranded
