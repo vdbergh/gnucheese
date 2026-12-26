@@ -3,7 +3,7 @@ Section: games
 Priority: extra
 Maintainer: Michel Van den Bergh <michel.vandenbergh@uhasselt.be>
 Uploaders: Vincent Legout <vlegout@debian.org>
-Build-Depends: debhelper (>= 9.0.0), autotools-dev, libgaviotatb-dev, dh-autoreconf
+Build-Depends: debhelper (>= 9.0.0), libgaviotatb-dev
 Standards-Version: 3.9.6
 Homepage: http://hardy.uhasselt.be/GnuCheese
 #Vcs-Git: git://git.debian.org/collab-maint/gnucheese.git

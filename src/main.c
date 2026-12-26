@@ -32,7 +32,6 @@
 #include <errno.h>                                                              
 #include <unistd.h>
 
-#include "config.h"
 #include "util.h"
 #include "eval.h"
 #include "book.h"

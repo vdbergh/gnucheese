@@ -24,4 +24,5 @@
      cracraft@ai.mit.edu, cracraft@stanfordalumni.org, cracraft@earthlink.net
 */
 #define PROGRAM	  "GnuCheese"
+#define VERSION	  "1.00"
 #define AUTHOR	  "Chua Kong Sian / Stuart Cracraft" 

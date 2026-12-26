@@ -1,7 +1,6 @@
 #include <stdio.h>
 
 
-#include "config.h"
 #include "endgame.h"
 #include "move.h"
 #include "log.h"
