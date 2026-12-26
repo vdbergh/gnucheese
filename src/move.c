@@ -1159,9 +1159,7 @@ void MoveFromString (board_t *board, int *move, char *s)
 	   {
 	     n2 = n1;
 	     kount++;
-	     Output("Y  ");
 	   }
-	   else Output("N  ");
 	 }
       }
       if (kount > 1)
