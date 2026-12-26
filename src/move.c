@@ -798,7 +798,7 @@ void MoveToSAN (board_t *board, int move, char *SAN)
 #define ITO8(a) ((a) >= '1' && (a) <= '8')
 #define PIECE(a) ((a)=='R' || (a)=='B' || (a)=='N' || (a)=='Q' || (a)=='K')
 
-inline int piece_id(const char c)
+int piece_id(const char c)
 {
 /* Given c, what is the piece id.  This only takes one char, which
  * isn't enough to handle two-character names (common in Russian text
