@@ -5,7 +5,7 @@ Maintainer: Michel Van den Bergh <michel.vandenbergh@uhasselt.be>
 Uploaders: Vincent Legout <vlegout@debian.org>
 Build-Depends: debhelper (>= 9.0.0), libgaviotatb-dev
 Standards-Version: 3.9.6
-Homepage: http://hardy.uhasselt.be/GnuCheese
+Homepage: https://github.com/vdbergh/gnucheese
 #Vcs-Git: git://git.debian.org/collab-maint/gnucheese.git
 #Vcs-Browser: http://git.debian.org/?p=collab-maint/gnucheese.git;a=summary
 

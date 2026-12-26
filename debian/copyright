@@ -1,6 +1,6 @@
 Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: gnucheese
-Source: http://hardy.uhasselt.be/GnuCheese
+Source: https://github.com/vdbergh/gnucheese
 
 Files: *
 Copyright: 2009-2014 Michel Van den Bergh <michel.vandenbergh@uhasselt.be>

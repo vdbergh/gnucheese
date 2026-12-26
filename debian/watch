@@ -1,2 +1,2 @@
-version=3
-http://hardy.uhasselt.be/GnuCheese/gnucheese-(.*)\.tar\.gz
+version=4
+https://github.com/vdbergh/gnucheese/tags .*/v?(\d[\d.]*)\.tar\.gz
