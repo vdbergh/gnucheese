@@ -1,3 +1,17 @@
+gnucheese (1.01-1) UNRELEASED; urgency=medium
+
+  * New upstream version.
+    - Fix build with modern compilers.
+    - Fix moves missing from saved PGN files.
+    - Fix promotions in piece-takes-piece notation (e.g. PxRQ).
+    - Fix biased random move selection in perftmc.
+    - Replace autotools by a simple Makefile.
+  * Drop configure.patch and the build dependencies on autotools-dev and
+    dh-autoreconf.
+  * Update homepage, source location and watch file.
+
+ -- Michel Van den Bergh <michel.vandenbergh@uhasselt.be>  Sat, 26 Dec 2026 10:57:20 +0100
+
 gnucheese (1.00-1) unstable; urgency=low
 
   * Initial release (Closes: #771853)
