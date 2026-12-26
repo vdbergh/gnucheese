@@ -1140,7 +1140,7 @@ void MoveFromString (board_t *board, int *move, char *s)
 	      ((piece_id(mvstr[2]) != empty) && mvstr[3] == '\0')))
    { /* KxP format */
       promote = ' ';
-      if (piece_id(mvstr[2] != empty)) {
+      if (piece_id(mvstr[2]) != empty) {
           promote = mvstr[2];
       }
       kount = 0;
