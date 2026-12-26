@@ -59,7 +59,7 @@ extern option_list_t Option[1];
 // functions
 
 
-extern void         OptionInit      ();
+extern void         OptionInit      (option_list_t *option);
 
 extern int         OptionSet          (option_list_t *option,
                                          const char var[],

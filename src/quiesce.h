@@ -1,5 +1,5 @@
 #ifndef QUIESCE_H
-#define QUIESCE
+#define QUIESCE_H
 
 int Quiesce (board_t *board, 
 	     searchdata_t *searchdata, 

@@ -6,7 +6,8 @@
 #
 # Variables that can be set on the command line, for example
 #   make CFLAGS="-g -O0"
-#   make CC=clang WARNINGS=-Wall
+#   make CC=clang
+#   make WARNINGS=-Wall                 do not treat warnings as errors
 #   make CC=x86_64-w64-mingw32-gcc      cross compile for Windows
 #   make SYSTEM_GTB=yes                 use the system's libgaviotatb
 
