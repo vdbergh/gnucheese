@@ -159,7 +159,7 @@ void set_myname(protocol_t *protocol){
 #else
     gitversion_s[0]='\0';
 #endif
-    snprintf(protocol->progname,MAXSTR,"%s %s%s%s%s",PROGRAM, VERSION,mode_s,debug_s,gitversion_s);
+    snprintf(protocol->progname,MAXSTR,"%s %s%s%s%.17s",PROGRAM, VERSION,mode_s,debug_s,gitversion_s);
     protocol->progname[MAXSTR-1]='\0';
 }    
 

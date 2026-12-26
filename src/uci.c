@@ -335,7 +335,7 @@ static void UciNormalizeType(char *dst, const char* src){
 
 
 static void UciOptionLineFormat(char * option_line,option_t *opt){
-    char option_string[MAXSTR];
+    char option_string[MAXSTR+16];
     char type[MAXSTR];
     char value[MAXSTR];
     int j;
