@@ -238,11 +238,11 @@ char *GameToString(game_t *game)
   for (i = game->InitialGameCnt; i <game->RealGameCnt; i++)
    {
       if (! (i % 2)) {
-        sprintf (s, "%s%d. ", s, i/2 + 1);
+        snprintf (s+strlen(s), sizeof(s)-strlen(s), "%d. ", i/2 + 1);
       }
       move=game->boards[i-game->InitialGameCnt].move;
       MoveToSAN(board,move,SANmv);
-      sprintf (s, "%s%s ", s, SANmv);
+      snprintf (s+strlen(s), sizeof(s)-strlen(s), "%s ", SANmv);
       MoveMake(board,move);
       if (strlen (s) > 80)
       {

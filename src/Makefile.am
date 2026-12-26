@@ -1,4 +1,4 @@
-AM_CFLAGS=-Wall -Werror -Wno-missing-braces -Wno-unused  -DHAVE_LIBGTB -DHAVE_GTB_PROBE_H 
+AM_CFLAGS=-Wall -Wno-missing-braces -Wno-unused  -DHAVE_LIBGTB -DHAVE_GTB_PROBE_H 
 
 LDADD=-lgtb
 

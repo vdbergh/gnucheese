@@ -310,7 +310,7 @@ static void ShowUpdateUci(searchparams_t *searchparams,
  */
 
 
-void inline SearchParseInput(board_t *board,
+static void inline SearchParseInput(board_t *board,
 			     searchparams_t *searchparams, 
 			     searchdata_t *searchdata, 
 			     searchstats_t *searchstats){

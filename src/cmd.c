@@ -196,7 +196,7 @@ void DoHumanMove(){
 
 #define TOKENS 3
 
-char *token[TOKENS];
+extern char *token[TOKENS];
 
 void cmd_accepted(void){
     // ignore for now

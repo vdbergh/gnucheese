@@ -55,6 +55,8 @@
 #include "krpkr.h"
 #include "krkp.h"
 
+eval_t evals;
+
 
 int LoneKing (board_t *board, int side, int loser);
 int ScoreKBNK (board_t *board, int side, int loser);

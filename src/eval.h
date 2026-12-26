@@ -286,6 +286,6 @@ void EvalDataInit(evaldata_t *evaldata);
 
 // variables
 
-eval_t evals;
+extern eval_t evals;
 
 #endif /* !EVAL_H */
