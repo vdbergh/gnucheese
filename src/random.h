@@ -14,5 +14,6 @@ extern uint64_t _Random;
 // functions
 
 void RandomInit(void);
+uint64_t RandomUniform(uint64_t n);
 
 #endif

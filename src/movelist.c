@@ -9,6 +9,7 @@
 #include "piece.h"
 #include "attack.h"
 #include "log.h"
+#include "random.h"
 
 
 // functions
@@ -162,11 +163,7 @@ void MoveListCopy(movelist_t *dst_movelist, movelist_t *src_movelist){
 }
 
 leaf * MoveListPickUniform(movelist_t *movelist){
-    int r;
-    int k;
-    r=rand();
-    k=r%movelist->gencnt;
-    return movelist->moves+k;
+    return movelist->moves+RandomUniform(movelist->gencnt);
 }
 
 leaf * MoveListPickRandom(movelist_t *movelist){

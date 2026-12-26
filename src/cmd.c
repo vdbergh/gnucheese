@@ -678,12 +678,12 @@ void cmd_perftmc(void){
 	upper=mean+2.576*sd;
 	lower=mean-2.576*sd;
 	last_elapsed=elapsed;
-	Output("m=%e sd=%e ci(99%%)=[%e,%e] n=%d sdn=%e t=%.2fs\n",
+	Output("m=%e sd=%e ci(99%%)=[%e,%e] n=%llu sdn=%e t=%.2fs\n",
 	       mean,
 	       sd,
 	       lower,
 	       upper,
-	       (int) nodes,
+	       (unsigned long long) nodes,
 	       sd*pow(nodes,0.5),
 	       elapsed);
     }
